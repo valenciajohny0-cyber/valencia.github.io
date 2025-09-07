@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>BALENCIAGA - Shoes</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="shoes.css">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+        <div class="logo">
+         <img src="logo.jpeg" alt="Logo">
+        </div>
+        <ul>
+            <li><a href="index.html">HOME</a></li>
+            <li><a href="about.html">ABOUT</a></li>
+            <li><a href="shoes.html" class="active">SHOES</a></li>
+            <li><a href="cloths.html">CLOTHS</a></li>
+            <li><a href="accessories.html">ACCESSORIES</a></li>
+            <li><a href="contact.html">CONTACT</a></li>
+       </ul>
+    </nav>
+
+    <!-- BANNER -->
+    <div class="banner" id="home">
+        <img src="shoesbanner.jpeg" alt="banner">
+    </div>
+
+    <!-- SLIDESHOW CONTAINER -->
+    <section class="slideshow">
+        <div class="slide fade">
+            <h2>Track 2 Sneaker</h2>
+            <img src="track2.jpeg" alt="Track 2 Sneaker">
+            <p class="desc">US $895</p>
+        </div>
+        <div class="slide fade">
+            <h2>Runner Graffiti</h2>
+            <img src="gray.jpeg" alt="Runner Graffiti">
+            <p class="desc">US $1,350</p>
+        </div>
+        <div class="slide fade">
+            <h2>Balenciaga Triple S Clear Sole</h2>
+            <img src="shoes1.jpeg" alt="Balenciaga Triple S Clear Sole">
+            <p class="desc">US $1,150</p>
+        </div>
+        <div class="slide fade">
+            <h2>Balenciaga Triple Sneakers</h2>
+            <img src="shoes2.jpeg" alt="Balenciaga Triple Sneakers">
+            <p class="desc">US $1,150</p>
+        </div>
+        <div class="slide fade">
+            <h2>Combat Strike Boots</h2>
+            <img src="bootsg.jpeg" alt="Combat Strike Boots">
+            <p class="desc">US $1,250</p>
+        </div>
+        <div class="slide fade">
+            <h2>Balenciaga Track Tennis Shoes</h2>
+            <img src="shoes6.jpeg" alt="Balenciaga Track Tennis Shoes">
+            <p class="desc">USD 1,225</p>
+        </div>
+        <div class="slide fade">
+            <h2>Balenciaga Track 2 </h2>
+            <img src="black.jpeg" alt="Balenciaga Track 2">
+            <p class="desc">US $755</p>
+        </div>
+        <div class="slide fade">
+            <h2>Balenciaga Track Sneakers</h2>
+            <img src="shoes3.jpeg" alt="Balenciaga Track Sneakers">
+            <p class="desc">USD $1,150</p>
+        </div>
+        <div class="slide fade">
+            <h2>Balenciaga Track2 Sneaker</h2>
+            <img src="shoes4.jpeg" alt="Balenciaga Track 2 Sneaker">
+            <p class="desc">USD $895</p>
+        </div>
+        <div class="slide fade">
+            <h2>Balenciaga Track Sneaker</h2>
+            <img src="shoes5.jpeg" alt="Balenciaga Track Sneaker">
+            <p class="desc">USD $1,952</p>
+        </div>
+
+        <!-- Next and Prev buttons -->
+        <a class="prev" onclick="plusSlides(-1)">&#10094;</a>
+        <a class="next" onclick="plusSlides(1)">&#10095;</a>
+
+        <!-- Dots -->
+        <div class="dots" style="text-align:center">
+            <span class="dot" onclick="currentSlide(1)"></span>
+            <span class="dot" onclick="currentSlide(2)"></span>
+            <span class="dot" onclick="currentSlide(3)"></span>
+            <span class="dot" onclick="currentSlide(4)"></span>
+            <span class="dot" onclick="currentSlide(5)"></span>
+            <span class="dot" onclick="currentSlide(6)"></span>
+            <span class="dot" onclick="currentSlide(7)"></span>
+            <span class="dot" onclick="currentSlide(8)"></span>
+            <span class="dot" onclick="currentSlide(9)"></span>
+            <span class="dot" onclick="currentSlide(10)"></span>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="historical-footer">
+        <div class="footer-silhouette"></div>
+        <div class="footer-content">
+            <div class="footer-social">
+                <a href="https://www.facebook.com/photo/?fbid=1500220098008706&set=a.162472078450188"><i class="fab fa-facebook"></i></a>
+                <a href="https://www.instagram.com/gab_asic9925?igsh=MWRuZTNkcGM5dTc5Mw=="><i class="fab fa-instagram"></i></a>
+                <a href="https://www.youtube.com/@ReymondGabriel-i4e"><i class="fab fa-youtube"></i></a>
+            </div>
+            <p>info@BALENCIAGA.com | +63 511 094 8422</p>
+            <p>TERMS & CONDITIONS | PRIVACY POLICY</p>
+            <p>This website is for project purposes only | Designed JOHNY VALENCIA</p>
+        </div>
+    </footer>
+
+    <script>
+        let slideIndex = 1;
+        showSlides(slideIndex);
+
+        // Next/Prev controls
+        function plusSlides(n) {
+            showSlides(slideIndex += n);
+        }
+
+        // Thumbnail image controls
+        function currentSlide(n) {
+            showSlides(slideIndex = n);
+        }
+
+        function showSlides(n) {
+            let i;
+            let slides = document.querySelectorAll(".slide");
+            let dots = document.querySelectorAll(".dot");
+            if (n > slides.length) { slideIndex = 1 }
+            if (n < 1) { slideIndex = slides.length }
+            slides.forEach(slide => slide.style.display = "none");
+            dots.forEach(dot => dot.className = dot.className.replace(" active", ""));
+            slides[slideIndex - 1].style.display = "block";
+            dots[slideIndex - 1].className += " active";
+        }
+    </script>
+
+</body>
+</html>

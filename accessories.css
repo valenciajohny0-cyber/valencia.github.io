@@ -1,0 +1,183 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+}
+
+.navbar {
+    margin: 0;
+    padding: 0;
+}
+
+.banner img {
+    display: block;
+    width: 100vh;
+    height: auto;
+}
+.navbar{
+     width: 100%; 
+     height: auto; 
+     margin-left: 3px;
+     padding: 10px;
+     float: auto;
+}
+.logo{
+     float: left;
+     padding-top: 0%;
+     cursor: pointer;
+     margin-bottom: 1%;
+    margin-left: 1%;
+}
+.logo img {
+    height: 40px;
+    transition: transform 0.3s ease;
+}
+.logo img:hover { transform: scale(1.1); 
+}
+.navbar ul {
+    list-style: none;
+    display: flex;
+    gap: 40px;
+    margin-left: 50%;
+    padding-top: 1%;
+}
+.navbar li {
+    text-decoration: none;
+    color:black;
+    font-weight: bold;
+    position: relative;
+    transition: none;
+}
+    .navbar li{
+    list-style: none;
+    display: flex;
+    gap: 40px;
+    position: relative;
+}
+.navbar a::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: -50px;
+    width: 0;
+    height: 2px;
+    background: none;
+    transition: none;
+}
+.navbar a:hover { color: brown;
+
+}
+.navbar a:hover::after { width: 100%; 
+}
+.navbar a {
+    color: #333;
+    text-decoration: brown;
+    font-family: 'Poppins', sans-serif;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+.navbar a:hover {
+    color: #92928e; /* Kulay kapag naka-hover */
+}
+/* ---------------- BANNER ---------------- */
+.banner {
+  position: relative;
+}
+.banner img {
+  width: 100%;
+  height: 500px;
+  object-fit: cover;
+  filter: brightness(60%);
+}
+.banner-text {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  color: white;
+}
+.banner-text h1 {
+  font-size: 50px;
+  font-family: 'Cinzel', serif;
+  letter-spacing: 2px;
+}
+.banner-text p {
+  font-size: 18px;
+  font-style: italic;
+}
+
+/* ---------------- ACCESSORIES SECTION ---------------- */
+.accessories-section {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+  padding: 60px;
+}
+.card {
+  background: #fff;
+  border: 1px solid #e2d7c7;
+  border-radius: 15px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+  text-align: center;
+  padding: 20px;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+.card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 12px 25px rgba(0,0,0,0.2);
+}
+.card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 12px;
+  margin-bottom: 15px;
+}
+.card h3 {
+  font-family: 'Cinzel', serif;
+  margin-bottom: 10px;
+  font-size: 20px;
+}
+.card p {
+  font-size: 14px;
+  line-height: 1.5;
+  margin-bottom: 15px;
+  color: #666;
+}
+.price {
+  font-size: 18px;
+  font-weight: bold;
+  color: #a67c52;
+  display: block;
+}
+
+/* ---------------- FOOTER ---------------- */
+.historical-footer {
+  background: #1a1a1a;
+  color: #ddd;
+  text-align: center;
+  padding: 30px;
+}
+.footer-social {
+  margin-bottom: 15px;
+}
+.footer-social a {
+  color: #ddd;
+  margin: 0 10px;
+  font-size: 20px;
+  transition: color 0.3s;
+}
+.footer-social a:hover {
+  color: #e4b89d;
+}
+.footer-content p {
+  font-size: 13px;
+  margin: 5px 0;
+}

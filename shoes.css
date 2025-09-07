@@ -1,0 +1,276 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+}
+
+.navbar {
+    margin: 0;
+    padding: 0;
+}
+
+.banner img {
+    display: block;
+    width: 100vh;
+    height: auto;
+}
+.navbar{
+     width: 100%; 
+     height: auto; 
+     margin-left: 3px;
+     padding: 10px;
+     float: auto;
+}
+.logo{
+     float: left;
+     padding-top: 0%;
+     cursor: pointer;
+     margin-bottom: 1%;
+    margin-left: 1%;
+}
+.logo img {
+    height: 40px;
+    transition: transform 0.3s ease;
+}
+.logo img:hover { transform: scale(1.1); 
+}
+.navbar ul {
+    list-style: none;
+    display: flex;
+    gap: 40px;
+    margin-left: 50%;
+    padding-top: 1%;
+}
+.navbar li {
+    text-decoration: none;
+    color:black;
+    font-weight: bold;
+    position: relative;
+    transition: none;
+}
+    .navbar li{
+    list-style: none;
+    display: flex;
+    gap: 40px;
+    position: relative;
+}
+.navbar a::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: -50px;
+    width: 0;
+    height: 2px;
+    background: none;
+    transition: none;
+}
+.navbar a:hover { color: brown;
+
+}
+.navbar a:hover::after { width: 100%; 
+}
+.navbar a {
+    color: #333;
+    text-decoration: brown;
+    font-family: 'Poppins', sans-serif;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+.navbar a:hover {
+    color: #92928e; /* Kulay kapag naka-hover */
+}
+
+
+  .banner img {
+      width: 1500px;
+      height: 800px;
+      max-height: 100vh;
+      object-fit: cover;
+      display: block;
+  }
+  .banner{
+      width: 100%;
+      background-position: center;
+      background-size: cover;
+      height: 100vh;
+      font-family: sans-serif;
+}
+   .banner { 
+    overflow-x: hidden;
+    overflow-y: auto;
+}
+
+/* ===== SLIDESHOW ===== */
+.slideshow {
+    margin-top: 100px; /* space for fixed navbar */
+    text-align: center;
+    max-width: 350px;
+    margin-left: auto;
+    margin-right: auto;
+    font-family: 'Poppins', sans-serif;
+}
+
+.slide {
+    display: none;
+}
+
+.slide h2 {
+    margin-bottom: 10px;
+    font-size: 30px;
+    font-weight: 600;
+}
+
+.slide img {
+    width: 100%;
+    height: 450px;
+    object-fit: cover;
+    border-radius: 10px;
+    box-shadow: 0px 4px 12px rgba(0,0,0,0.2);
+}
+
+.desc {
+    margin-top: 8px;
+    font-size: 30px;
+    color: #080606ff;
+}
+
+/* Fade animation */
+.fade {
+    animation: fadeEffect 1s ease-in-out;
+}
+
+@keyframes fadeEffect {
+    from { opacity: 0.4; }
+    to { opacity: 1; }
+}
+.slideshow {
+  position: relative;
+  max-width: 500px;   /* lapad ng slideshow */
+  margin: 50px auto;
+  text-align: center;
+}
+
+.slide {
+  display: none;
+}
+
+.slide img {
+  width: 400px;      /* portrait width */
+  height: 550px;     /* portrait height */
+  object-fit: cover; /* para hindi ma-distort */
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+  margin: 0 auto;
+}
+
+.slide h2 {
+  margin: 15px 0 5px;
+  font-size: 1.4em;
+}
+
+.desc {
+  font-weight: bold;
+  color: #444;
+}
+
+/* Next & prev buttons */
+.prev, .next {
+  cursor: pointer;
+  position: absolute;
+  top: 45%;
+  width: auto;
+  padding: 16px;
+  color: black;
+  font-weight: bold;
+  font-size: 24px;
+  border-radius: 50%;
+  background: rgba(255,255,255,0.7);
+  user-select: none;
+  transition: 0.3s;
+}
+
+.next {
+  right: -60px;
+}
+
+.prev {
+  left: -60px;
+}
+
+.prev:hover, .next:hover {
+  background-color: black;
+  color: white;
+}
+
+/* Dots */
+.dots {
+  margin-top: 20px;
+}
+
+.dot {
+  cursor: pointer;
+  height: 12px;
+  width: 12px;
+  margin: 0 4px;
+  background-color: #bbb;
+  border-radius: 50%;
+  display: inline-block;
+  transition: background 0.3s;
+}
+
+.dot.active, .dot:hover {
+  background-color: black;
+}
+
+
+/* ===== FOOTER ===== */
+.historical-footer {
+    position: relative;
+    background-color:#92928e;
+    color: black;
+    text-align: center;
+    padding-top: 50px;
+    font-family: 'Poppins', sans-serif;
+}
+
+.footer-silhouette {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 150px;
+}
+
+.footer-content {
+    position: relative;
+    z-index: 2;
+    padding: 20px;
+}
+
+.footer-social {
+    margin-bottom: 20px;
+}
+
+.footer-social a {
+    color: white;
+    margin: 0 8px;
+    font-size: 20px;
+    transition: color 0.3s;
+}
+
+.footer-social a:hover {
+    color: black;
+}
+
+.footer-content p {
+    margin: 5px 0;
+    font-size: 14px;
+}
+
+

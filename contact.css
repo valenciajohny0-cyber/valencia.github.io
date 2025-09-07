@@ -1,0 +1,239 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+}
+
+.navbar {
+    margin: 0;
+    padding: 0;
+}
+
+.banner img {
+    display: block;
+    width: 100vh;
+    height: auto;
+}
+.navbar{
+     width: 100%; 
+     height: auto; 
+     margin-left: 3px;
+     padding: 10px;
+     float: auto;
+}
+.logo{
+     float: left;
+     padding-top: 0%;
+     cursor: pointer;
+     margin-bottom: 1%;
+    margin-left: 1%;
+}
+.logo img {
+    height: 40px;
+    transition: transform 0.3s ease;
+}
+.logo img:hover { transform: scale(1.1); 
+}
+.navbar ul {
+    list-style: none;
+    display: flex;
+    gap: 40px;
+    margin-left: 50%;
+    padding-top: 1%;
+}
+.navbar li {
+    text-decoration: none;
+    color:black;
+    font-weight: bold;
+    position: relative;
+    transition: none;
+}
+    .navbar li{
+    list-style: none;
+    display: flex;
+    gap: 40px;
+    position: relative;
+}
+.navbar a::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: -50px;
+    width: 0;
+    height: 2px;
+    background: none;
+    transition: none;
+}
+.navbar a:hover { color: brown;
+
+}
+.navbar a:hover::after { width: 100%; 
+}
+.navbar a {
+    color: #333;
+    text-decoration: brown;
+    font-family: 'Poppins', sans-serif;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+.navbar a:hover {
+    color: #92928e; /* Kulay kapag naka-hover */
+}
+
+
+.contact-section {
+  padding: 50px 10%;
+}
+
+.contact-header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.contact-header h1 {
+  font-size: 2.5em;
+  margin-bottom: 10px;
+}
+
+.contact-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 50px;
+}
+
+.contact-form form {
+  display: flex;
+  flex-direction: column;
+}
+
+.contact-form label {
+  margin-bottom: 5px;
+  font-weight: 600;
+}
+
+.contact-form input, 
+.contact-form textarea {
+  margin-bottom: 20px;
+  padding: 12px;
+  border: 1px solid #beacac;
+  outline: none;
+  font-size: 1em;
+  border-radius: 6px;
+  transition: 0.3s;
+}
+
+.contact-form input:focus, 
+.contact-form textarea:focus {
+  border-color: black;
+}
+
+.contact-form button {
+  padding: 14px;
+  background: black;
+  color: rgb(204, 186, 186);
+  border: none;
+  font-size: 1em;
+  font-weight: bold;
+  cursor: pointer;
+  border-radius: 6px;
+  transition: 0.3s;
+}
+
+.contact-form button:hover {
+  background: #444;
+}
+
+.contact-info h2 {
+  margin-bottom: 20px;
+  font-size: 1.5em;
+}
+
+.contact-info p {
+  margin: 10px 0;
+  font-size: 1.1em;
+}
+
+.contact-info i {
+  margin-right: 10px;
+  color: black;
+}
+
+.social-links {
+  margin-top: 20px;
+}
+
+.social-links a {
+  margin-right: 15px;
+  font-size: 1.3em;
+  color: black;
+  transition: 0.3s;
+}
+
+.social-links a:hover {
+  color: gray;
+}
+
+.contact-footer {
+  text-align: center;
+  padding: 20px;
+  background: #000;
+  color: white;
+  margin-top: 50px;
+}
+
+@media (max-width: 768px) {
+  .contact-container {
+    grid-template-columns: 1fr;
+  }
+}
+
+.historical-footer {
+    position: relative;
+    background-color:#92928e;
+    color: black;
+    text-align: center;
+    padding-top: 30px;
+    font-family: 'Poppins', sans-serif;
+}
+
+.footer-silhouette {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 150px;
+}
+
+.footer-content {
+    position: relative;
+    z-index: 2;
+    padding: 20px;
+}
+
+.footer-social {
+    margin-bottom: 5px;
+}
+
+.footer-social a {
+    color: white;
+    margin: 0 8px;
+    font-size: 20px;
+    transition: color 0.3s;
+}
+
+.footer-social a:hover {
+    color: black;
+}
+
+.footer-content p {
+    margin: 5px 0;
+    font-size: 14px;
+}
+
+

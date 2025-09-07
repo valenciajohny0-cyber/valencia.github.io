@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Balenciaga - About</title>
+    <link rel="stylesheet" href="about.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- NAVIGATION -->
+    <nav class="navbar">
+        <div class="logo">
+            <img src="logo.jpeg" alt="Balenciaga Logo">
+        </div>
+        <ul class="nav-links">
+            <li><a href="index.html">HOME</a></li>
+            <li><a href="about.html" class="active">ABOUT</a></li>
+            <li><a href="shoes.html">SHOES</a></li>
+            <li><a href="cloths.html">CLOTHS</a></li>
+            <li><a href="accessories.html">ACCESSORIES</a></li>
+             <li><a href="contact.html">CONTACT</a></li>
+        </ul>
+    </nav>
+
+    <!-- BANNER -->
+    <header class="banner">
+        <img src="banner2.jpeg" alt="Balenciaga Banner">
+    </header>
+     <section class="about">
+        <h1>ABOUT BALENCIAGA</h1>
+     </section>
+
+    <!-- SLIDER -->
+    <section class="slider-container">
+        <div class="slider" id="slider">
+            <div class="slide"><img src="img1.jpeg" alt="Slide 1"></div>
+            <div class="slide"><img src="img2.jpeg" alt="Slide 2"></div>
+            <div class="slide"><img src="img3.jpeg" alt="Slide 3"></div>
+            <div class="slide"><img src="img4.jpeg" alt="Slide 4"></div>
+        </div>
+        <button class="prev" onclick="moveSlide(-1)">&#10094;</button>
+        <button class="next" onclick="moveSlide(1)">&#10095;</button>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section class="about">
+       <h2><p>
+            Founded in 1917 by the legendary Spanish designer Cristóbal Balenciaga, 
+            the fashion house quickly earned the title “the master of us all” from none other than Christian Dior. 
+            Balenciaga revolutionized women’s fashion with his innovative silhouettes, architectural tailoring, and 
+            an uncompromising pursuit of design perfection.
+        </p>
+        <p>
+            Relocating from Spain to Paris during the Spanish Civil War, Cristóbal Balenciaga continued to push 
+            boundaries through avant-garde creations like the balloon jacket, the cocoon coat, and the high-waisted baby doll dress.
+            Today, under the creative direction of Demna, Balenciaga fuses its heritage of precision with 
+            a bold, streetwear-driven aesthetic, redefining modern luxury for the 21st century.
+        </p>
+        <p>
+            From the catwalks of Paris to the streets of major cities, Balenciaga continues to inspire fashion enthusiasts 
+            and set new standards for style, innovation, and elegance.
+        </p></h2> 
+
+    </section>
+    <footer class="historical-footer">
+    <div class="footer-silhouette"></div>
+    <div class="footer-content">
+        <div class="footer-social">
+            <a href="https://www.facebook.com/photo/?fbid=1500220098008706&set=a.162472078450188"><i class="fab fa-facebook"></i></a>
+            <a href="https://www.instagram.com/gab_asic9925?igsh=MWRuZTNkcGM5dTc5Mw=="><i class="fab fa-instagram"></i></a>
+            <a href="https://www.youtube.com/@ReymondGabriel-i4e"><i class="fab fa-youtube"></i></a>
+        </div>
+        <p>info@BALENCIAGA.com | +63 511 094 8422</p>
+        <p>TERMS & CONDITIONS | PRIVACY POLICY</p>
+        <p>This website is for project purposes only | Designed JOHNY VALENCIA</p>
+</footer>
+    <script>
+        let currentSlide = 0;
+        const slides = document.querySelectorAll(".slide");
+        const slider = document.getElementById("slider");
+
+        function showSlide(index) {
+            if (index >= slides.length) currentSlide = 0;
+            else if (index < 0) currentSlide = slides.length - 1;
+            else currentSlide = index;
+            slider.style.transform = `translateX(${-currentSlide * 100}%)`;
+        }
+
+        function moveSlide(step) {
+            showSlide(currentSlide + step);
+        }
+
+        // Auto-slide every 4 seconds
+        setInterval(() => {
+            moveSlide(1);
+        }, 4000);
+
+        showSlide(currentSlide);
+    </script>
+
+</body>
+</html>
